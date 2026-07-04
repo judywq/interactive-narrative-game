@@ -1,4 +1,4 @@
-# AI Text Game
+# Interactive Narrative Game
 
 Interactive narrative game in French.
 
