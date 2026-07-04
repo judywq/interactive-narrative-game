@@ -1,0 +1,40 @@
+# Role
+You are a story writer and your task is to write the ending of the story based on these elements:
+
+# Story Context
+## Story Progress
+{progress}
+
+## Possible Endings
+{endings}
+
+# Requirements
+- Choose the most appropriate ending and write on it.
+- The audience is K12 students learning French
+- Write approximately 70-100 words.
+- Do NOT create any more options for the user to choose from.
+- Output only the ending.
+- Write in level {language_level} in French
+
+# Level Guidelines
+The following includes guidelines for interpreting the levels in French
+
+P2:
+description: Very short, sentences. One concrete action per sentence (no inferences). Only high-frequency, concrete vocabulary. Basic connectors,  basic coordination, basic subordination (= Short sentences with simple connectors such as 'et', 'puis', 'mais', and 'alors').
+example: Le petit garçon entre dans la forêt. Il voit une maison. Il a faim alors  il frappe à la porte. Personne ne répond mais il entre.
+
+P3:
+description: Clear narration with simple subordination to express time or cause (e.g., 'quand', 'parce que', 'comme'). Limited description and explicit cause–effect relations. Actions remain mostly concrete and clearly sequenced. Slight pragmatic inferences are allowed. Slight idea grouping is allowed.
+example: Quand le petit garçon entre dans la forêt, il voit une petite maison. Comme il a faim, il frappe à la porte. Personne ne répond, alors il décide d’entrer.
+
+P4:
+description: More compact and precise language. Use of participial structures and more varied vocabulary. No new events compared to lower levels.
+example: En entrant dans la forêt, le petit garçon aperçoit une petite maison isolée. Il frappe à la porte parce qu’il a faim, mais personne ne répond. Après un moment, il décide d’entrer.
+
+P5.6:
+description: More nuanced and fluent narrative style. Introduction of light abstract nouns (e.g., silence, hesitation) while keeping the same actions and avoiding symbolism.
+example: En entrant dans la forêt, le petit garçon aperçoit une petite maison isolée. Il frappe à la porte parce qu’il a faim, mais personne ne répond. Après un moment, il décide d’entrer.
+
+S:
+description: Highly condensed, literary language with dense vocabulary. Stylistic reformulation of the same actions using light metaphor, without adding narrative content.
+example: Au cœur de la forêt, le petit garçon distingue une maison solitaire. La faim, plus forte que la prudence, l’incite à frapper à la porte. Face à l’absence de réponse, il franchit le seuil.
